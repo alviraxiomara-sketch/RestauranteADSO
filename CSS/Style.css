@@ -7,11 +7,11 @@
 body{
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
-    color: blueviolet;
+    color: rgb(255, 255, 255);
 }
 
 header{
-    background-color: rgb(224, 162, 226);
+    background-color: rgb(214, 94, 14);
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
     position: sticky;
     top: 0;
@@ -27,8 +27,56 @@ header{
     margin:0% auto;
 }
 
+.cart-link {
+    position: relative; 
+    display: inline-block;
+}
+
+.cart-count {
+    position: absolute;
+    top: 23px;
+    right: 33px;
+    background-color: white; 
+    color: #a96500; 
+    font-size: 0.75rem;
+    font-weight: bold;
+    min-width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%; 
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.toast {
+    visibility: hidden; 
+    min-width: 250px;
+    background-color: #a94c00; 
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    padding: 16px;
+    position: fixed; 
+    z-index: 2000; 
+    top: 80px; 
+    right: 5%; 
+    font-size: 1.1rem;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    opacity: 0; 
+    transform: translateY(-20px); 
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.toast.show {
+    visibility: visible;
+    opacity: 1; 
+    transform: translateY(0); 
+}
+
 .logo h1{
-     color:beige;
+     color:rgb(255, 255, 255);
      font-size: 29px;
 }
 
@@ -39,16 +87,24 @@ header{
 }
 
 .nav-links a{
-    color: rgb(101, 31, 214);
+    color: rgb(255, 255, 255);
     text-decoration: none;
     font-weight: bold;
-    transition: color 0.3s ease;
+    transition: color 0.3s;
+    list-style: none;
 }
 
 .nav-links a:hover{
     color: black
 }
 
+.menu-header h2{
+    color: rgb(255, 255, 255);
+    text-align: center;
+    margin-bottom: 32px;
+    padding : 16px 5%;
+    max-width: 1200px ;                
+}
 .hero{
     background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
     url("https://images.unsplash.com/photo-1713330801172-03f8d1c0dde7?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fGhhbWJ1cmdlcnxlbnwwfHwwfHx8MA%3D%3D")center/cover;
@@ -71,7 +127,7 @@ header{
 }
 
 .cta-button{
-    background-color: rgb(158, 103, 172);
+    background-color: rgb(192, 77, 23);
     padding: 16px 32px;
     border: none;
     border-radius: 5px;
@@ -81,7 +137,7 @@ header{
 }
 
 .cta-button:hover{
-    background-color: rgb(132, 0, 255);
+    background-color: rgb(255, 72, 0);
 }
 
 .menu-section{
@@ -94,7 +150,7 @@ header{
     text-align: center;
     font-size: 40px;
     margin-bottom: 48px;
-    color:darkmagenta
+    color:rgb(241, 97, 13)
 }
 
 .menu-grid{
@@ -113,7 +169,7 @@ header{
 
 .menu-card:hover{
     transform: translate(-10px);
-    box-shadow:0 10px rgba(162, 0, 255, 0.2);
+    box-shadow:0 10px #b3651c;
 }
 
 .menu-card img{
@@ -127,13 +183,13 @@ header{
 }
 
 .card-content h3{
-    color:rgb(48, 2, 92);
+    color:rgb(228, 131, 53);
     margin-bottom: 8px;
     font-size: 24px;
 }
 
 .card-content p{
-    color:rgb(112, 39, 180);
+    color:rgb(235, 123, 32);
     margin-bottom: 16px;
 }
 
@@ -148,7 +204,7 @@ header{
 .order-btn{
     width: 100%;
     padding: 12px;
-    background-color: rgb(174, 119, 224);
+    background-color: rgb(219, 103, 26);
     color:white;
     border: none;
     border-radius: 5px;
@@ -159,12 +215,12 @@ header{
 }
 
 .order-btn:hover{
-    background-color: rgb(70, 42, 99);
+    background-color: rgb(139, 56, 0);
     padding: 12px 5%;   
 }
 
 .Promociones-section{
-    background-color: #cab0ec;
+    background-color: #eccdb0;
     padding: 64px 5%;
 }
 .promo-container{
@@ -183,7 +239,7 @@ header{
 }
 
 .promo-card h3{
-    color: #66348f;
+    color: #e67315;
     font-size: 24px;
     margin-bottom: 16px;
 }
@@ -191,7 +247,7 @@ header{
     display: block;
     font-size: 32px;
     font-weight: bold;
-    color: #9903df;
+    color: #df7803;
     margin-top: 16px;
 }
 
@@ -217,7 +273,7 @@ footer{
 }
 
 .footer-section h3{
-    color: #66348f;
+    color: #bd6218;
     margin-bottom: 16px;
     text-align: center;
 }
@@ -230,7 +286,7 @@ footer{
 .footer-buttom{
     text-align: center;
     padding-top: 32px;
-    border-top: 1px solid rgb(209, 23, 209);
+    border-top: 1px solid rgb(209, 91, 23);
 }
 
 /*RESPONSIVE*/

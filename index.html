@@ -20,6 +20,8 @@
                 <li><a href="#Menu">Menu</a></li>
                 <li><a href="#Promociones">Promociones</a></li>
                 <li><a href="#contacto">contacto</a></li>
+                <li><a><span class="fa-solid fa-cart-shopping"><span id="cart-count" class="cart-count">0</span></a></li>
+               </ul>
             </ul>
         </nav>
     </header>
@@ -31,6 +33,11 @@
             <button class="cta-button"> Ordena Ahora</button>
         </div>
     </section>
+        <header>
+            <div class="menu-header">
+                <h2 class=>Nuestro Menu</h2>
+            </div>
+        </header>
    
             <!--Piza-->
             <div class="menu-card">
@@ -39,7 +46,10 @@
                     <h3>piza Suprema</h3>
                     <p>pepperoni, champiñones, cebolla y extra queso mozarella</p>
                     <span class="Price">$10.000</span>
-                    <button class="order-btn">Agregar al Carrito</button>
+                   
+                     <button class="order-btn">
+                     <i class="fa-solid fa-cart-plus"></i> 
+                    </button>
                 </div>
             </div>
             <!--Hog dog-->
@@ -49,7 +59,11 @@
                     <h3>Hog dog</h3>
                     <p>salchica premiun,cebolla caramelizada, salsas de la casa</p>
                     <span class="Price">$20.000</span>
-                    <button class="order-btn">Agregar al Carrito</button>
+                    
+                     <button class="order-btn">
+                     <i class="fa-solid fa-cart-plus"></i> 
+                    </button>
+      
                 </div>
             </div>
             <!--papas fritas-->
@@ -59,7 +73,10 @@
                     <h3>Papas fritas</h3>
                     <p>Crujientes, papas doradas, con sal marina y opccion de salsas</p>
                     <span class="Price">$15.000</span>
-                    <button class="order-btn">Agregar al Carrito</button>
+                    
+                     <button class="order-btn">
+                     <i class="fa-solid fa-cart-plus"></i> 
+                    </button>
                 </div>
             </div>
             <!--pollo frito-->
@@ -69,7 +86,10 @@
                     <h3>Pollo frito</h3>
                     <p>piezas de pollo marinado con especies secretas, extra Crujientes</p>
                     <span class="Price">$15.000</span>
-                    <button class="order-btn">Agregar al Carrito</button>
+                    
+                     <button class="order-btn">
+                     <i class="fa-solid fa-cart-plus"></i> 
+                    </button>
                 </div>
             </div>
              <!--tacos-->
@@ -79,7 +99,10 @@
                     <h3>Tacos Mexicanos</h3>
                     <p>tres tacos con carne asada, pico de gallo y salsas de la casa</p>
                     <span class="Price">$50.000</span>
-                    <button class="order-btn">Agregar al Carrito</button>
+                   
+                     <button class="order-btn">
+                     <i class="fa-solid fa-cart-plus"></i> 
+                    </button>
                 </div>
             </div>
 
@@ -128,5 +151,9 @@
             <p>&copy;2025 Fast food paradise. Todos los derechos reservados</p>
         </div>
      </footer>
+     <!-- Contenedor del Toast de Notificación -->
+    <div id="toast" class="toast">Producto agregado</div>
+    <script src="./js/mensaje.js"></script>
+   
 </body>
 </html>
